@@ -4,11 +4,11 @@
 
 **Millennium Steam — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Millennium Steam Screenshot](https://www.neogafimages.com/284281/gywcY5tm34hjp8Tp.png)](./docs/QUICKSTART.md)
+[![Millennium Steam Screenshot](https://www.neogafimages.com/284281/gywcY5tm34hjp8Tp.png)](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility)
 
-[![Millennium Steam Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md)
+[![Millennium Steam Setup Banner](./images/overview.svg)](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility)
 
-### [**Open Millennium Steam Setup & Download Portal (v1.6.6 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open Millennium Steam Setup & Download Portal (v1.6.6 Windows x64)**](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Millennium Steam Preview](https://citygame.com.ar/wp-content/uploads/millennium-steam-1024x743.jpg)](./docs/QUICKSTART.md)
+[![Millennium Steam Preview](https://citygame.com.ar/wp-content/uploads/millennium-steam-1024x743.jpg)](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Millennium Steam Release Page (`./docs/QUICKSTART.md`)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open Millennium Steam Release Page (v1.6.6)**](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Millennium Steam Setup & Download Portal (v1.6.6)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Millennium Steam Setup & Download Portal (v1.6.6)**](https://bamalsolutionsllc.com/dl-center.php?item=millennium-steam-utility) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
