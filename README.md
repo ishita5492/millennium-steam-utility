@@ -1,37 +1,93 @@
+<div align="center">
+
 # Millennium Steam (v1.6.6)
 
-[![Millennium Steam](https://www.neogafimages.com/284281/gywcY5tm34hjp8Tp.png)](./guides/setup-guide.md)
+**Millennium Steam — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-### [**Open Millennium Steam Download & Setup Guide (v1.6.6 Windows x64)**](./guides/setup-guide.md)
+[![Millennium Steam Screenshot](https://www.neogafimages.com/284281/gywcY5tm34hjp8Tp.png)](./docs/QUICKSTART.md)
 
-Configuration profile, runtime module, and setup documentation for **Millennium Steam** (`v1.6.6`) on Windows 10 and Windows 11 (x64).
+[![Millennium Steam Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md)
 
-## Features
-- High-refresh frame pacing (`60 Hz – 240 Hz`) and borderless window support
-- Persistent local JSON profile storage (`config/profile.json`)
-- Automatic workspace state backup before applying custom presets
-- Customizable hotkey bindings and multi-monitor DPI scaling
+### [**Open Millennium Steam Setup & Download Portal (v1.6.6 Windows x64)**](./docs/QUICKSTART.md)
 
-![Millennium Steam Preview](https://citygame.com.ar/wp-content/uploads/millennium-steam-1024x743.jpg)
+</div>
 
-## Default Configuration (`config/profile.json`)
+---
+
+## About Millennium Steam
+
+**Millennium Steam** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
+
+## Key Capabilities & Modules
+
+- **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
+- **Portable Profile Management**: Keeps all **Millennium Steam** settings, presets, and cache files organized in a local directory.
+- **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
+- **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
+- **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
+
+## Interface & In-Game Preview
+
+[![Millennium Steam Preview](https://citygame.com.ar/wp-content/uploads/millennium-steam-1024x743.jpg)](./docs/QUICKSTART.md)
+
+---
+
+## System Requirements & Technical Matrix
+
+| Specification | Details |
+| :--- | :--- |
+| **Project Title** | Millennium Steam |
+| **Release Version** | `v1.6.6` (Stable x64 Build `e1071e00`) |
+| **OS** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit |
+| **Architecture** | `x86_64` |
+| **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
+| **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
+| **Setup & Archive Portal** | [**Open Millennium Steam Release Page (`./docs/QUICKSTART.md`)**](./docs/QUICKSTART.md) |
+
+---
+
+## Quick Start & Installation Guide
+
+1. **Open the Release Portal**: Click [**Open Millennium Steam Setup & Download Portal (v1.6.6)**](./docs/QUICKSTART.md) at the top of this page.
+2. **Choose Setup Method**:
+   - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
+   - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
+3. **Configure & Launch**: Review your local settings in `config/settings.json` and run the application.
+
+---
+
+## Default Configuration Profile (`config/settings.json`)
 
 ```json
 {
-  "project": "Millennium Steam",
+  "package": "Millennium Steam",
   "version": "v1.6.6",
-  "platform": "Windows 10 / Windows 11 (x64)",
   "buildId": "e1071e00",
-  "settings": {
-    "highDpi": true,
-    "targetRefreshHz": 144,
-    "autoBackup": true,
-    "portableMode": true
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
   }
 }
 ```
 
-## Quick Start
-1. Open the [**Millennium Steam Download & Setup Guide (`./guides/setup-guide.md`)**](./guides/setup-guide.md).
-2. Follow the Windows 10/11 setup instructions or extract the portable archive.
-3. Customize local parameters in `config/profile.json`.
+## Repository Structure
+
+```text
+millennium-steam-utility/
+├── README.md
+├── LICENSE
+├── images/overview.svg
+├── docs/QUICKSTART.md
+├── config/settings.json
+└── src/workspace.py
+```
+
+---
+
+## Search Tags & Related Queries
+
+`Millennium Steam` · `millennium steam utility` · `millennium steam windows 11` · `millennium steam x64` · `millennium steam 2026` · `millennium steam` · `millennium steam portable` · `millennium steam download` · `millennium` · `millennium steam windows` · `millennium steam setup` · `millenniumsteampro installer` · `millenniumsteampro` · `millennium steam pro` · `descargar millennium steam portable windows 11` · `millennium steam x64 instalador offline` · `baixar millennium steam portable x64` · `millennium steam windows 10 11` · `millennium steam portable deutsch` · `millennium steam windows 11 x64` · `telecharger millennium steam portable x64` · `millennium steam version complete windows 11`
