@@ -4,7 +4,7 @@
 
 **Millennium Steam — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Millennium Steam Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/ss_74b3cab9b4eb3fce3d8a3c4eb4dde8f15c0c9800.1920x1080.jpg)](./docs/QUICKSTART.md)
+[![Millennium Steam Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg)](./docs/QUICKSTART.md)
 
 [![Millennium Steam Setup Banner](./images/capture.svg)](./docs/QUICKSTART.md)
 
